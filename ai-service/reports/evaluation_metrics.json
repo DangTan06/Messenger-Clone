@@ -1,0 +1,456 @@
+{
+  "trained_at": "2026-12-17T17:31:57.302407+00:00",
+  "num_test": 92,
+  "accuracy": 0.8804,
+  "accuracy_unaccented": 0.8913,
+  "precision_macro": 0.9017,
+  "recall_macro": 0.8809,
+  "f1_macro": 0.8847,
+  "classes": [
+    "ask_time_date",
+    "bot_capabilities",
+    "bot_identity",
+    "connection_issue",
+    "forgot_password",
+    "goodbye",
+    "greeting",
+    "how_add_member",
+    "how_change_avatar",
+    "how_create_group",
+    "how_recall_message",
+    "how_send_file",
+    "how_use_ai_in_group",
+    "out_of_scope",
+    "thanks"
+  ],
+  "confusion_matrix": [
+    [
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      4,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      6,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      6,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      5,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      6,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      6,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      6,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      11,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      4
+    ]
+  ],
+  "classification_report": {
+    "ask_time_date": {
+      "precision": 0.8,
+      "recall": 0.8,
+      "f1-score": 0.8,
+      "support": 5.0
+    },
+    "bot_capabilities": {
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.8,
+      "support": 6.0
+    },
+    "bot_identity": {
+      "precision": 0.8571428571428571,
+      "recall": 1.0,
+      "f1-score": 0.9230769230769231,
+      "support": 6.0
+    },
+    "connection_issue": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1-score": 0.8888888888888888,
+      "support": 5.0
+    },
+    "forgot_password": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "goodbye": {
+      "precision": 0.8333333333333334,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8333333333333334,
+      "support": 6.0
+    },
+    "greeting": {
+      "precision": 0.8333333333333334,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8333333333333334,
+      "support": 6.0
+    },
+    "how_add_member": {
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1-score": 0.8571428571428571,
+      "support": 6.0
+    },
+    "how_change_avatar": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "how_create_group": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1-score": 0.8888888888888888,
+      "support": 5.0
+    },
+    "how_recall_message": {
+      "precision": 0.8333333333333334,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8333333333333334,
+      "support": 6.0
+    },
+    "how_send_file": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "how_use_ai_in_group": {
+      "precision": 0.8333333333333334,
+      "recall": 1.0,
+      "f1-score": 0.9090909090909091,
+      "support": 5.0
+    },
+    "out_of_scope": {
+      "precision": 0.7857142857142857,
+      "recall": 0.8461538461538461,
+      "f1-score": 0.8148148148148148,
+      "support": 13.0
+    },
+    "thanks": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1-score": 0.8888888888888888,
+      "support": 5.0
+    },
+    "accuracy": 0.8804347826086957,
+    "macro avg": {
+      "precision": 0.901746031746032,
+      "recall": 0.8808547008547011,
+      "f1-score": 0.8847194780528115,
+      "support": 92.0
+    },
+    "weighted avg": {
+      "precision": 0.8915631469979296,
+      "recall": 0.8804347826086957,
+      "f1-score": 0.8799206429641212,
+      "support": 92.0
+    }
+  },
+  "misclassified": [
+    {
+      "text": "dich sang tieng nhat tu xin chao",
+      "true_intent": "out_of_scope",
+      "predicted_intent": "greeting",
+      "confidence": 0.2779
+    },
+    {
+      "text": "tử vi cung bạch dương hôm nay",
+      "true_intent": "out_of_scope",
+      "predicted_intent": "ask_time_date",
+      "confidence": 0.2913
+    },
+    {
+      "text": "mình không cần hỏi thêm nữa",
+      "true_intent": "goodbye",
+      "predicted_intent": "how_add_member",
+      "confidence": 0.1361
+    },
+    {
+      "text": "muốn lập nhóm chat với nhiều người",
+      "true_intent": "how_create_group",
+      "predicted_intent": "how_add_member",
+      "confidence": 0.2127
+    },
+    {
+      "text": "bạn biết trả lời những chủ đề nào",
+      "true_intent": "bot_capabilities",
+      "predicted_intent": "bot_identity",
+      "confidence": 0.1371
+    },
+    {
+      "text": "bắt đầu trò chuyện",
+      "true_intent": "greeting",
+      "predicted_intent": "goodbye",
+      "confidence": 0.19
+    },
+    {
+      "text": "recall message như thế nào",
+      "true_intent": "how_recall_message",
+      "predicted_intent": "out_of_scope",
+      "confidence": 0.12
+    },
+    {
+      "text": "what time is it",
+      "true_intent": "ask_time_date",
+      "predicted_intent": "out_of_scope",
+      "confidence": 0.1462
+    },
+    {
+      "text": "ty",
+      "true_intent": "thanks",
+      "predicted_intent": "out_of_scope",
+      "confidence": 0.1697
+    },
+    {
+      "text": "messener fake dùng thế nào",
+      "true_intent": "bot_capabilities",
+      "predicted_intent": "how_use_ai_in_group",
+      "confidence": 0.1327
+    },
+    {
+      "text": "tại sao tin nhắn hiện nút thử lại",
+      "true_intent": "connection_issue",
+      "predicted_intent": "how_recall_message",
+      "confidence": 0.2638
+    }
+  ]
+}

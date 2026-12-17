@@ -1,0 +1,79 @@
+=== BÁO CÁO ĐÁNH GIÁ MODEL AI ASSISTANT ===
+Thời gian train    : 2026-12-17T17:31:57.302407+00:00
+Số mẫu test        : 92
+Accuracy (có dấu)  : 0.8804
+Accuracy (ko dấu)  : 0.8913
+Precision (macro)  : 0.9017
+Recall (macro)     : 0.8809
+F1-score (macro)   : 0.8847
+
+=== CLASSIFICATION REPORT ===
+                     precision    recall  f1-score   support
+
+      ask_time_date     0.8000    0.8000    0.8000         5
+   bot_capabilities     1.0000    0.6667    0.8000         6
+       bot_identity     0.8571    1.0000    0.9231         6
+   connection_issue     1.0000    0.8000    0.8889         5
+    forgot_password     1.0000    1.0000    1.0000         6
+            goodbye     0.8333    0.8333    0.8333         6
+           greeting     0.8333    0.8333    0.8333         6
+     how_add_member     0.7500    1.0000    0.8571         6
+  how_change_avatar     1.0000    1.0000    1.0000         6
+   how_create_group     1.0000    0.8000    0.8889         5
+ how_recall_message     0.8333    0.8333    0.8333         6
+      how_send_file     1.0000    1.0000    1.0000         6
+how_use_ai_in_group     0.8333    1.0000    0.9091         5
+       out_of_scope     0.7857    0.8462    0.8148        13
+             thanks     1.0000    0.8000    0.8889         5
+
+           accuracy                         0.8804        92
+          macro avg     0.9017    0.8809    0.8847        92
+       weighted avg     0.8916    0.8804    0.8799        92
+
+=== CONFUSION MATRIX ===
+Chú thích chỉ số intent:
+  [ 0] ask_time_date
+  [ 1] bot_capabilities
+  [ 2] bot_identity
+  [ 3] connection_issue
+  [ 4] forgot_password
+  [ 5] goodbye
+  [ 6] greeting
+  [ 7] how_add_member
+  [ 8] how_change_avatar
+  [ 9] how_create_group
+  [10] how_recall_message
+  [11] how_send_file
+  [12] how_use_ai_in_group
+  [13] out_of_scope
+  [14] thanks
+
+                       0   1   2   3   4   5   6   7   8   9  10  11  12  13  14
+      ask_time_date |   4   0   0   0   0   0   0   0   0   0   0   0   0   1   0
+   bot_capabilities |   0   4   1   0   0   0   0   0   0   0   0   0   1   0   0
+       bot_identity |   0   0   6   0   0   0   0   0   0   0   0   0   0   0   0
+   connection_issue |   0   0   0   4   0   0   0   0   0   0   1   0   0   0   0
+    forgot_password |   0   0   0   0   6   0   0   0   0   0   0   0   0   0   0
+            goodbye |   0   0   0   0   0   5   0   1   0   0   0   0   0   0   0
+           greeting |   0   0   0   0   0   1   5   0   0   0   0   0   0   0   0
+     how_add_member |   0   0   0   0   0   0   0   6   0   0   0   0   0   0   0
+  how_change_avatar |   0   0   0   0   0   0   0   0   6   0   0   0   0   0   0
+   how_create_group |   0   0   0   0   0   0   0   1   0   4   0   0   0   0   0
+ how_recall_message |   0   0   0   0   0   0   0   0   0   0   5   0   0   1   0
+      how_send_file |   0   0   0   0   0   0   0   0   0   0   0   6   0   0   0
+how_use_ai_in_group |   0   0   0   0   0   0   0   0   0   0   0   0   5   0   0
+       out_of_scope |   1   0   0   0   0   0   1   0   0   0   0   0   0  11   0
+             thanks |   0   0   0   0   0   0   0   0   0   0   0   0   0   1   4
+
+=== CÁC CÂU BỊ ĐOÁN SAI (11) ===
+- "dich sang tieng nhat tu xin chao" | Đúng: out_of_scope -> Đoán: greeting (conf=0.2779)
+- "tử vi cung bạch dương hôm nay" | Đúng: out_of_scope -> Đoán: ask_time_date (conf=0.2913)
+- "mình không cần hỏi thêm nữa" | Đúng: goodbye -> Đoán: how_add_member (conf=0.1361)
+- "muốn lập nhóm chat với nhiều người" | Đúng: how_create_group -> Đoán: how_add_member (conf=0.2127)
+- "bạn biết trả lời những chủ đề nào" | Đúng: bot_capabilities -> Đoán: bot_identity (conf=0.1371)
+- "bắt đầu trò chuyện" | Đúng: greeting -> Đoán: goodbye (conf=0.19)
+- "recall message như thế nào" | Đúng: how_recall_message -> Đoán: out_of_scope (conf=0.12)
+- "what time is it" | Đúng: ask_time_date -> Đoán: out_of_scope (conf=0.1462)
+- "ty" | Đúng: thanks -> Đoán: out_of_scope (conf=0.1697)
+- "messener fake dùng thế nào" | Đúng: bot_capabilities -> Đoán: how_use_ai_in_group (conf=0.1327)
+- "tại sao tin nhắn hiện nút thử lại" | Đúng: connection_issue -> Đoán: how_recall_message (conf=0.2638)

@@ -1,0 +1,14 @@
+{
+  "name": "messenger-local-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Realtime Messenger-like Chat with Local ML AI Assistant",
+  "scripts": {
+    "generate-secrets": "node scripts/generate-secrets.mjs",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "dev:all": "node scripts/dev-all.mjs",
+    "build": "npm --prefix server run build && npm --prefix client run build",
+    "test:server": "npm --prefix server test"
+  }
+}
